@@ -1,0 +1,7 @@
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+data/embeddings.npy
+data/embeddings_manifest.json
+.DS_Store
