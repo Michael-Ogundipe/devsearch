@@ -1,0 +1,40 @@
+{
+  "dataset": "seeded synthetic unit vectors; not a relevance benchmark",
+  "vector_count": 5000,
+  "query_count": 30,
+  "dimensions": 384,
+  "raw_vector_bytes": 7680000,
+  "threads": 1,
+  "exact": {
+    "build_ms": 0.697375000527245,
+    "serialized_bytes": 7680045,
+    "p50_ms": 0.39056199875631137,
+    "p95_ms": 0.4381794987239118
+  },
+  "hnsw": {
+    "m": 16,
+    "ef_construction": 80,
+    "build_ms": 2000.1058329999069,
+    "serialized_bytes": 8399578,
+    "searches": [
+      {
+        "ef_search": 8,
+        "recall_at_10_vs_exact": 0.15666666666666665,
+        "p50_ms": 0.05375050113798352,
+        "p95_ms": 0.08650030122225866
+      },
+      {
+        "ef_search": 32,
+        "recall_at_10_vs_exact": 0.43666666666666665,
+        "p50_ms": 0.14943750102247577,
+        "p95_ms": 0.20124200009377088
+      },
+      {
+        "ef_search": 128,
+        "recall_at_10_vs_exact": 0.84,
+        "p50_ms": 0.43004149938496994,
+        "p95_ms": 0.45010404955974076
+      }
+    ]
+  }
+}
