@@ -1,0 +1,62 @@
+[
+  {
+    "id": "doc_001",
+    "title": "Flutter Performance",
+    "content": "Avoid unnecessary widget rebuilds to improve application rendering performance.",
+    "category": "flutter"
+  },
+  {
+    "id": "doc_002",
+    "title": "Database Indexing",
+    "content": "Database indexes improve query performance by reducing the amount of data that needs to be scanned.",
+    "category": "database"
+  },
+  {
+    "id": "doc_003",
+    "title": "FastAPI Concurrency",
+    "content": "Asynchronous endpoints allow a server to handle concurrent requests efficiently during IO operations.",
+    "category": "backend"
+  },
+  {
+    "id": "doc_004",
+    "title": "Flutter State Management",
+    "content": "State management controls how application data changes and updates the user interface.",
+    "category": "flutter"
+  },
+  {
+    "id": "doc_005",
+    "title": "Session Management",
+    "content": "Session invalidation prevents previously authenticated clients from accessing protected resources.",
+    "category": "security"
+  },
+  {
+    "id": "doc_006",
+    "title": "Flutter Lazy Lists",
+    "content": "ListView.builder creates list items on demand as they become visible, reducing unnecessary widget construction for large lists.",
+    "category": "flutter"
+  },
+  {
+    "id": "doc_007",
+    "title": "Dart Isolates",
+    "content": "CPU-intensive work can run in a separate Dart isolate so the main isolate remains responsive while processing user interface events.",
+    "category": "dart"
+  },
+  {
+    "id": "doc_008",
+    "title": "Python Context Managers",
+    "content": "The with statement manages resources such as open files and ensures cleanup when execution exits the context.",
+    "category": "python"
+  },
+  {
+    "id": "doc_009",
+    "title": "Redis Caching",
+    "content": "A cache stores frequently requested data in memory to reduce repeated database queries and lower response latency.",
+    "category": "backend"
+  },
+  {
+    "id": "doc_010",
+    "title": "Database Transactions",
+    "content": "A database transaction groups multiple operations so they can be committed together or rolled back if an operation fails.",
+    "category": "database"
+  }
+]
